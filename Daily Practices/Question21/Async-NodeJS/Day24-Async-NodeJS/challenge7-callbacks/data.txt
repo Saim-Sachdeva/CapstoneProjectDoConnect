@@ -1,0 +1,3 @@
+Hello! This is the content of data.txt.
+Asynchronous programming in Node.js is powerful.
+Callbacks, Promises, and Async/Await are key patterns.

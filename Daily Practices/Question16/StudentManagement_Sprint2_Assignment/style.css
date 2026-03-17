@@ -1,0 +1,17 @@
+
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+}
+
+.profile-box{
+display:flex;
+flex-direction:column;
+gap:10px;
+background:white;
+padding:25px;
+max-width:350px;
+margin:30px auto;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}

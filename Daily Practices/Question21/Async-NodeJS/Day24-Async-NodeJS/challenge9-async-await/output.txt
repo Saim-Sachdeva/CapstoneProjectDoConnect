@@ -1,0 +1,3 @@
+Hello from input.txt!
+This content will be copied to output.txt using Promises and Async/Await.
+Node.js asynchronous programming makes this clean and efficient.

@@ -1,0 +1,16 @@
+{
+  "name": "node-day16-assignment",
+  "version": "1.0.0",
+  "description": "Day 16 - Introduction to Node.js & Basics",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "figlet": "^1.6.0",
+    "moment": "^2.30.1"
+  }
+}
